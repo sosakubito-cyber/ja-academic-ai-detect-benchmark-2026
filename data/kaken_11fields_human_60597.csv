@@ -1,0 +1,30 @@
+section,cohort_id,label_ja,label_en,judged_n,false_high_k,rewrite_notice_k,observed_fpr_pct,wilson_95ci_low_pct,wilson_95ci_high_pct,measurement_date
+kaken_11_broad_division,kaken_A,A 人文社会系,Humanities & Social Sciences,15794,0,5,0.0000,0.0000,0.0243,2026-12-11
+kaken_11_broad_division,kaken_B,B 数学・物理・地球惑星,"Mathematics, Physics & Earth Sciences",3853,1,0,0.0260,0.0046,0.1469,2026-12-11
+kaken_11_broad_division,kaken_C,C 機械・電気・土木・建築・防災,"Mechanical, Electrical & Civil Engineering",4465,1,0,0.0224,0.0040,0.1268,2026-12-11
+kaken_11_broad_division,kaken_D,D 材料・化学工学・応用物理・医工学,"Materials, Applied Physics & Biomedical Eng.",3831,0,0,0.0000,0.0000,0.1002,2026-12-11
+kaken_11_broad_division,kaken_E,E 化学,Chemistry,3849,0,0,0.0000,0.0000,0.0997,2026-12-11
+kaken_11_broad_division,kaken_F,F 農学・獣医・畜産,Agricultural & Veterinary Sciences,6050,0,0,0.0000,0.0000,0.0635,2026-12-11
+kaken_11_broad_division,kaken_G,G 生物学・神経科学,Biological Sciences & Neuroscience,3787,1,0,0.0264,0.0047,0.1494,2026-12-11
+kaken_11_broad_division,kaken_H,H 薬学・病理・感染免疫,"Pharmacology, Pathology & Immunology",3853,0,0,0.0000,0.0000,0.0996,2026-12-11
+kaken_11_broad_division,kaken_I,I 医学・看護・スポーツ健康,"Medicine, Nursing & Health Sciences",7094,0,0,0.0000,0.0000,0.0541,2026-12-11
+kaken_11_broad_division,kaken_J,J 情報学,Informatics,4241,0,1,0.0000,0.0000,0.0905,2026-12-11
+kaken_11_broad_division,kaken_K,K 環境学,Environmental Studies,3780,0,3,0.0000,0.0000,0.1015,2026-12-11
+paper_type,type_original,原著論文,Original Research Article,39358,2,,0.0051,0.0014,0.0185,2026-12-11
+paper_type,type_bulletin,紀要,University Bulletin Paper,7709,0,,0.0000,0.0000,0.0498,2026-12-11
+paper_type,type_thesis,学位論文,Doctoral / Degree Thesis,3277,1,,0.0305,0.0054,0.1727,2026-12-11
+paper_type,type_review,総説,Review Article,4000,0,,0.0000,0.0000,0.0959,2026-12-11
+paper_type,type_note,研究ノート,Research Note,2226,0,,0.0000,0.0000,0.1723,2026-12-11
+paper_type,type_proceedings,学会予稿,Conference Proceedings,2542,0,,0.0000,0.0000,0.1509,2026-12-11
+paper_type,type_guideline,ガイドライン,Clinical / Technical Guideline,144,0,,0.0000,0.0000,2.5985,2026-12-11
+paper_type,type_case_report,症例報告,Case Report,1341,0,,0.0000,0.0000,0.2857,2026-12-11
+validation_cohort,corpus4_human_total_60597,2022年以前の日本語論文（CORPUS4全体・独立評価）,All Pre-2022 Human Japanese Papers (CORPUS4 Independent),60597,3,9,0.0050,0.0017,0.0146,2026-12-11
+validation_cohort,untouched_final_holdout_34816,最終確認用ワンショット・ホールドアウト（規則確定後1回のみ集計）,Strictly Untouched One-Shot Final Holdout,34816,2,6,0.0057,0.0016,0.0209,2026-12-11
+validation_cohort,non_native_japanese_2938,"非母語話者と推定される書き手の日本語論文（独立2,316＋以前622）",Estimated Non-Native Japanese Authors Cohort,2938,0,2,0.0000,0.0000,0.1306,2026-12-11
+validation_cohort,prior_corpus3_remeasured_13500,以前の評価用データ再測定（CORPUS3）,Prior CORPUS3 Long-Paper Pool Re-measured,13500,1,,0.0074,0.0013,0.0420,2026-12-11
+validation_cohort,prior_independent_4204,以前の独立確認用データ再測定,Prior Independent Holdout Pool Re-measured,4204,0,,0.0000,0.0000,0.0913,2026-12-11
+validation_cohort,fresh_hold_7240,追加収集した検証用ホールドアウト,Fresh Holdout Set (CORPUS4 fresh-1/2),7240,0,2,0.0000,0.0000,0.0530,2026-12-11
+validation_cohort,short_human_cuts_100_600_combined,人の論文からの短文切り出し（100〜600字・4長さ合算）,Human Paper Short Cuts Combined (100-600 chars),14453,4,,0.0277,0.0108,0.0711,2026-12-03
+validation_cohort,short_human_nonpaper_essays_abstracts,論文以外の人の短文（作文・スピーチ・要旨、100〜600字）,"Human Non-Paper Short Texts (Essays, Speeches, Abstracts)",3618,2,,0.0553,0.0152,0.2013,2026-12-03
+validation_cohort,short_human_fullwidth_comma_period,全角カンマ・ピリオド（，．）表記の人の短文,Human Cuts Written with Full-Width Comma/Period (，．),6712,0,,0.0000,0.0000,0.0572,2026-12-03
+validation_cohort,short_human_nonpaper_general_prose,2022年以前の人の非論文一般文章（報道・Wikipedia・国会会議録等）,Pre-2022 Human Non-Paper General Prose,4150,0,,0.0000,0.0000,0.0925,2026-12-05

@@ -1,0 +1,321 @@
+{
+  "benchmark": "ja-academic-ai-detect-benchmark-2026",
+  "operator": "文章カルテ運営 (Bunshokarte Operations)",
+  "detector_version": "DETECT15c＋LGR＋S3f＋P1（2026-12-11）",
+  "ai_full_papers_by_family": [
+    {
+      "family_id": "claude_anthropic",
+      "family": "Claude（Anthropic）",
+      "judged_n": 418,
+      "detected_high_k": 415,
+      "inconclusive_unsure_k": 3,
+      "false_human_like_low_k": 0,
+      "detection_rate": 0.99282297,
+      "detection_rate_display": "99.3%",
+      "wilson_95ci_low": 0.97911365,
+      "wilson_95ci_high": 0.99755626,
+      "measurement_date": "2026-12-11"
+    },
+    {
+      "family_id": "gpt_openai",
+      "family": "GPT（OpenAI）",
+      "judged_n": 231,
+      "detected_high_k": 231,
+      "inconclusive_unsure_k": 0,
+      "false_human_like_low_k": 0,
+      "detection_rate": 1.0,
+      "detection_rate_display": "100.0%",
+      "wilson_95ci_low": 0.98364174,
+      "wilson_95ci_high": 1.0,
+      "measurement_date": "2026-12-11"
+    },
+    {
+      "family_id": "gemini_google",
+      "family": "Gemini（Google）",
+      "judged_n": 121,
+      "detected_high_k": 120,
+      "inconclusive_unsure_k": 1,
+      "false_human_like_low_k": 0,
+      "detection_rate": 0.99173554,
+      "detection_rate_display": "99.2%",
+      "wilson_95ci_low": 0.95466824,
+      "wilson_95ci_high": 0.99853966,
+      "measurement_date": "2026-12-11"
+    },
+    {
+      "family_id": "all_3_families_total",
+      "family": "全3系統合計（Claude + GPT + Gemini）",
+      "judged_n": 770,
+      "detected_high_k": 766,
+      "inconclusive_unsure_k": 4,
+      "false_human_like_low_k": 0,
+      "detection_rate": 0.99480519,
+      "detection_rate_display": "99.5%",
+      "wilson_95ci_low": 0.98671957,
+      "wilson_95ci_high": 0.99797808,
+      "measurement_date": "2026-12-11"
+    },
+    {
+      "family_id": "case_report_subset_72",
+      "family": "うち症例報告・事例報告形式（内数）",
+      "judged_n": 72,
+      "detected_high_k": 69,
+      "inconclusive_unsure_k": 3,
+      "false_human_like_low_k": 0,
+      "detection_rate": 0.95833333,
+      "detection_rate_display": "95.8%",
+      "wilson_95ci_low": 0.88450535,
+      "wilson_95ci_high": 0.98572945,
+      "measurement_date": "2026-12-11"
+    },
+    {
+      "family_id": "halfwidth_punct_variant_360",
+      "family": "句読点半角置換バリアント（別集計）",
+      "judged_n": 360,
+      "detected_high_k": 359,
+      "inconclusive_unsure_k": 1,
+      "false_human_like_low_k": 0,
+      "detection_rate": 0.99722222,
+      "detection_rate_display": "99.7%",
+      "wilson_95ci_low": 0.98443516,
+      "wilson_95ci_high": 0.9995095,
+      "measurement_date": "2026-12-11"
+    }
+  ],
+  "short_text_length_sensitivity": [
+    {
+      "length_chars": 50,
+      "human_judged_n": 2000,
+      "human_false_high_k": 1,
+      "human_wilson_95ci_low": 8.827e-05,
+      "human_wilson_95ci_high": 0.00282694,
+      "ai_judged_n": 500,
+      "ai_detected_high_k": 45,
+      "ai_false_human_like_low_k": 0,
+      "ai_detection_rate": 0.09,
+      "ai_wilson_95ci_low": 0.0679422,
+      "ai_wilson_95ci_high": 0.11830999,
+      "humanized_ai_detected_high_k": null,
+      "humanized_ai_detection_rate": null,
+      "fullwidth_comma_period_ai_detected_high_k": null,
+      "fullwidth_comma_period_ai_detection_rate": null,
+      "measurement_date": "2026-12-03"
+    },
+    {
+      "length_chars": 100,
+      "human_judged_n": 3614,
+      "human_false_high_k": 3,
+      "human_wilson_95ci_low": 0.00028234,
+      "human_wilson_95ci_high": 0.00243795,
+      "ai_judged_n": 992,
+      "ai_detected_high_k": 403,
+      "ai_false_human_like_low_k": 0,
+      "ai_detection_rate": 0.40625,
+      "ai_wilson_95ci_low": 0.37610532,
+      "ai_wilson_95ci_high": 0.43711798,
+      "humanized_ai_detected_high_k": 162,
+      "humanized_ai_detection_rate": 0.16330645,
+      "fullwidth_comma_period_ai_detected_high_k": 212,
+      "fullwidth_comma_period_ai_detection_rate": 0.21370968,
+      "measurement_date": "2026-12-03"
+    },
+    {
+      "length_chars": 200,
+      "human_judged_n": 3614,
+      "human_false_high_k": 0,
+      "human_wilson_95ci_low": 0.0,
+      "human_wilson_95ci_high": 0.00106185,
+      "ai_judged_n": 992,
+      "ai_detected_high_k": 717,
+      "ai_false_human_like_low_k": 0,
+      "ai_detection_rate": 0.72278226,
+      "ai_wilson_95ci_low": 0.69410762,
+      "ai_wilson_95ci_high": 0.74973807,
+      "humanized_ai_detected_high_k": 572,
+      "humanized_ai_detection_rate": 0.5766129,
+      "fullwidth_comma_period_ai_detected_high_k": 359,
+      "fullwidth_comma_period_ai_detection_rate": 0.36189516,
+      "measurement_date": "2026-12-03"
+    },
+    {
+      "length_chars": 300,
+      "human_judged_n": 3614,
+      "human_false_high_k": 1,
+      "human_wilson_95ci_low": 4.885e-05,
+      "human_wilson_95ci_high": 0.00156582,
+      "ai_judged_n": 992,
+      "ai_detected_high_k": 849,
+      "ai_false_human_like_low_k": 0,
+      "ai_detection_rate": 0.85584677,
+      "ai_wilson_95ci_low": 0.8326151,
+      "ai_wilson_95ci_high": 0.87633299,
+      "humanized_ai_detected_high_k": 757,
+      "humanized_ai_detection_rate": 0.76310484,
+      "fullwidth_comma_period_ai_detected_high_k": 553,
+      "fullwidth_comma_period_ai_detection_rate": 0.55745968,
+      "measurement_date": "2026-12-03"
+    },
+    {
+      "length_chars": 600,
+      "human_judged_n": 3611,
+      "human_false_high_k": 0,
+      "human_wilson_95ci_low": 0.0,
+      "human_wilson_95ci_high": 0.00106273,
+      "ai_judged_n": 895,
+      "ai_detected_high_k": 866,
+      "ai_false_human_like_low_k": 0,
+      "ai_detection_rate": 0.96759777,
+      "ai_wilson_95ci_low": 0.95385227,
+      "ai_wilson_95ci_high": 0.97734628,
+      "humanized_ai_detected_high_k": 816,
+      "humanized_ai_detection_rate": 0.91173184,
+      "fullwidth_comma_period_ai_detected_high_k": 840,
+      "fullwidth_comma_period_ai_detection_rate": 0.93854749,
+      "measurement_date": "2026-12-03"
+    }
+  ],
+  "non_paper_ai_prose_claude_code": {
+    "total_judged_n": 3649,
+    "total_detected_high_k": 3181,
+    "total_false_human_like_low_k": 0,
+    "by_length": [
+      {
+        "length_chars": 100,
+        "judged_n": 1288,
+        "detected_high_k": 1032,
+        "false_human_like_low_k": 0,
+        "detection_rate": 0.80124224,
+        "wilson_95ci_low": 0.77856616,
+        "wilson_95ci_high": 0.82212668,
+        "measurement_date": "2026-12-05"
+      },
+      {
+        "length_chars": 200,
+        "judged_n": 1056,
+        "detected_high_k": 879,
+        "false_human_like_low_k": 0,
+        "detection_rate": 0.83238636,
+        "wilson_95ci_low": 0.80866122,
+        "wilson_95ci_high": 0.85370191,
+        "measurement_date": "2026-12-05"
+      },
+      {
+        "length_chars": 300,
+        "judged_n": 834,
+        "detected_high_k": 804,
+        "false_human_like_low_k": 0,
+        "detection_rate": 0.96402878,
+        "wilson_95ci_low": 0.94911342,
+        "wilson_95ci_high": 0.97468889,
+        "measurement_date": "2026-12-05"
+      },
+      {
+        "length_chars": 600,
+        "judged_n": 349,
+        "detected_high_k": 348,
+        "false_human_like_low_k": 0,
+        "detection_rate": 0.99713467,
+        "wilson_95ci_low": 0.9839501,
+        "wilson_95ci_high": 0.99949403,
+        "measurement_date": "2026-12-05"
+      },
+      {
+        "length_chars": 1000,
+        "judged_n": 95,
+        "detected_high_k": 92,
+        "false_human_like_low_k": 0,
+        "detection_rate": 0.96842105,
+        "wilson_95ci_low": 0.91122753,
+        "wilson_95ci_high": 0.98920306,
+        "measurement_date": "2026-12-05"
+      },
+      {
+        "length_chars": 2000,
+        "judged_n": 27,
+        "detected_high_k": 26,
+        "false_human_like_low_k": 0,
+        "detection_rate": 0.96296296,
+        "wilson_95ci_low": 0.81716146,
+        "wilson_95ci_high": 0.99343202,
+        "measurement_date": "2026-12-05"
+      }
+    ],
+    "human_nonpaper_general_prose_false_high": {
+      "judged_n": 4150,
+      "false_high_k": 0
+    }
+  },
+  "ai_rewritten_human_papers_lgr_eval": {
+    "cohort_id": "ai_rewritten_human_papers_175",
+    "measurement_date": "2026-12-11",
+    "judged_n": 175,
+    "detected_ai_like_high_k": 0,
+    "inconclusive_unsure_post_lgr_k": 167,
+    "shown_human_like_low_pre_lgr_k": 91,
+    "shown_human_like_low_post_lgr_k": 8,
+    "shown_human_like_post_lgr_wilson_95ci": [
+      0.02334316,
+      0.08760195
+    ],
+    "rewrite_suspected_notice_k": 17,
+    "rewrite_suspected_notice_rate_pct": 9.71,
+    "rewrite_suspected_wilson_95ci": [
+      0.06153749,
+      0.15005533
+    ],
+    "human_long_papers_shown_human_like_share_pre_lgr": 0.787,
+    "human_long_papers_shown_human_like_share_post_lgr": 0.63,
+    "note": "AI-rewritten human drafts remain a fundamental limitation of statistical AI detection: LGR prevents falsely certifying them as 'human-like' (reducing 'human-like' from 91/175 to 8/175 and routing 167/175 to 'inconclusive'), while explicit rewrite-suspected notices catch 17/175 (9.71%)."
+  },
+  "dec2026_supplementary_claude_genre_stress_test": {
+    "cohort_id": "dec2026_claude_hard_negative_genre_stress_469",
+    "snapshot_date": "2026-12-23",
+    "total_papers_n": 469,
+    "models": {
+      "claude_fable": 249,
+      "claude_opus": 145,
+      "claude_sonnet": 75
+    },
+    "genres": {
+      "case_report": 136,
+      "adversarial_rewrite": 95,
+      "original": 89,
+      "short_comm": 52,
+      "math_theory": 49,
+      "bursty_human_style": 48
+    },
+    "academic_fields_covered": 10,
+    "outcomes": {
+      "false_human_like_low_k": 0,
+      "false_human_like_wilson_95ci": [
+        0.0,
+        0.0081245
+      ],
+      "full_paper_detected_high_k": 448,
+      "full_paper_detection_rate_pct": 95.52,
+      "full_paper_wilson_95ci": [
+        0.93252086,
+        0.97052997
+      ],
+      "cut_600chars_detected_high_k": 466,
+      "cut_600chars_detection_rate_pct": 99.36,
+      "cut_600chars_wilson_95ci": [
+        0.98136398,
+        0.99782229
+      ],
+      "cut_300chars_detected_high_k": 442,
+      "cut_300chars_detection_rate_pct": 94.24,
+      "cut_300chars_wilson_95ci": [
+        0.91753557,
+        0.96013678
+      ],
+      "adversarial_cross_model_rewrite_pairs_n": 95,
+      "adversarial_rewrite_retained_high_k": 94,
+      "adversarial_rewrite_dropped_to_inconclusive_k": 1,
+      "adversarial_rewrite_wilson_95ci": [
+        0.94275991,
+        0.99813947
+      ]
+    }
+  }
+}

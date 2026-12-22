@@ -1,0 +1,20 @@
+section,cohort_id,label_ja,length_chars,judged_n,detected_high_k,inconclusive_unsure_k,shown_human_like_low_k,rate_pct,wilson_95ci_low_pct,wilson_95ci_high_pct,measurement_date
+ai_full_papers,claude_anthropic,Claude（Anthropic）,,418,415,3,0,99.28,97.91,99.76,2026-12-11
+ai_full_papers,gpt_openai,GPT（OpenAI）,,231,231,0,0,100.00,98.36,100.00,2026-12-11
+ai_full_papers,gemini_google,Gemini（Google）,,121,120,1,0,99.17,95.47,99.85,2026-12-11
+ai_full_papers,all_3_families_total,全3系統合計（Claude + GPT + Gemini）,,770,766,4,0,99.48,98.67,99.80,2026-12-11
+ai_full_papers,case_report_subset_72,うち症例報告・事例報告形式（内数）,,72,69,3,0,95.83,88.45,98.57,2026-12-11
+ai_full_papers,halfwidth_punct_variant_360,句読点半角置換バリアント（別集計）,,360,359,1,0,99.72,98.44,99.95,2026-12-11
+short_text_ai,short_ai_50chars,短文 50字（AI執筆文）,50,500,45,455,0,9.00,6.79,11.83,2026-12-03
+short_text_ai,short_ai_100chars,短文 100字（AI執筆文）,100,992,403,589,0,40.62,37.61,43.71,2026-12-03
+short_text_humanized_ai,short_humanized_ai_100chars,短文 100字（人らしく機械加工したAI文）,100,992,162,830,0,16.33,14.16,18.76,2026-12-03
+short_text_ai,short_ai_200chars,短文 200字（AI執筆文）,200,992,717,275,0,72.28,69.41,74.97,2026-12-03
+short_text_humanized_ai,short_humanized_ai_200chars,短文 200字（人らしく機械加工したAI文）,200,992,572,420,0,57.66,54.56,60.70,2026-12-03
+short_text_ai,short_ai_300chars,短文 300字（AI執筆文）,300,992,849,143,0,85.58,83.26,87.63,2026-12-03
+short_text_humanized_ai,short_humanized_ai_300chars,短文 300字（人らしく機械加工したAI文）,300,992,757,235,0,76.31,73.57,78.85,2026-12-03
+short_text_ai,short_ai_600chars,短文 600字（AI執筆文）,600,895,866,29,0,96.76,95.39,97.73,2026-12-03
+short_text_humanized_ai,short_humanized_ai_600chars,短文 600字（人らしく機械加工したAI文）,600,895,816,79,0,91.17,89.13,92.86,2026-12-03
+nonpaper_ai_prose,claude_code_heldout_prose_3649,"非論文のAI説明・報告文（Claude Code 未学習 3,649か所）",100-2000,3649,3181,468,0,87.17,86.05,88.22,2026-12-05
+ai_rewritten_human_text,rewrite_suspected_notice_175,人の論文をAIが書き直した文（「AI書き直し疑い」表示）,full_paper,175,17,167,8,9.71,6.15,15.01,2026-12-11
+dec2026_claude_stress_test,claude_fable_opus_sonnet_469_doc,2026年12月追加検証：難関ジャンルClaude論文469本（Fable/Opus/Sonnet・論文単位）,full_paper,469,448,21,0,95.52,93.25,97.05,2026-12-23
+dec2026_claude_stress_test,claude_fable_opus_sonnet_469_600c,2026年12月追加検証：難関ジャンルClaude論文469本（600字切り出し）,600,469,466,3,0,99.36,98.14,99.78,2026-12-23
