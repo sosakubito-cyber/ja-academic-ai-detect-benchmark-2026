@@ -15,7 +15,7 @@
 > - AI執筆論文の検出率: 770本のうち **766本**（99.5%）を検出し、「人の文章に近い」と誤認したAI論文は0本でした。難関ジャンルの追加Claude論文469本でも、論文単位で95.5%を検出しています。
 > - 明確な弱点の公開: 200字未満の短文では感度が大きく下がります（100字で40.6%）。また、人の下書きをAIで整えた文章は9割以上が保留判定になります。**判定結果はAI使用の証拠にはなりません。**
 > - 無料Web診断: https://bunshokarte.com （登録不要・文章保存ゼロ、1日あたりの回数上限あり）
-> - 関連リンク: [精度と検証方法](https://bunshokarte.com/accuracy) ｜ [編集・メディア検収向け](https://bunshokarte.com/media) ｜ [推敲ベータ＆Chrome拡張](https://bunshokarte.com/extension) ｜ [有料・請求書払い先行受付](https://bunshokarte.com/pricing#waitlist) ｜ [Zenn技術検証記事](https://zenn.dev/sosakubito/articles/ja-paper-ai-detector-60597-benchmark) ｜ [note解説ハブ](https://note.com/hashtag/AIとやってみた)
+> - 関連リンク: [精度と検証方法](https://bunshokarte.com/accuracy) ｜ [編集・メディア検収向け](https://bunshokarte.com/media) ｜ [推敲ベータ＆Chrome拡張](https://bunshokarte.com/extension) ｜ [有料・請求書払い先行受付](https://bunshokarte.com/pricing#waitlist) ｜ [Zenn技術検証記事](https://zenn.dev/sosakubito/articles/f04516a48b8d48) ｜ [note解説ハブ](https://note.com/hashtag/AIとやってみた)
 
 ![Japanese Academic AI Detection Benchmark 2026 Social Overview](./assets/social_preview_1280x640.png)
 

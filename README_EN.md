@@ -14,7 +14,7 @@
 > - **Unseen-Topic Full AI Papers ($n = 770$)**: **766 / 770 detected (99.5%, 95% CI: 98.67% – 99.80%)** — GPT `231/231 (100.0%)`, Claude `415/418 (99.3%)`, Gemini `120/121 (99.2%)`, with **0 papers** misclassified as `"Human-like"`.
 > - **Dec 2026 Claude Hard-Negative Genre Stress Test ($n = 469$)**: **466 / 469 (99.36%)** at 600 chars, **448 / 469 (95.52%)** full-paper, **0 / 469 (0.00%)** misclassified as `"Human-like"`.
 > - **Live Web Checker**: https://bunshokarte.com (Free to try without registration for PDF/Word up to 10MB & 200 pages with fair-use daily limits; Personal plan JPY 980/mo & Lab/Corporate invoice plan JPY 3,980/mo waitlist at https://bunshokarte.com/pricing#waitlist)
-> - **Companion Resources**: [Accuracy & Methodology](https://bunshokarte.com/accuracy) ｜ [Editorial & Media Teams](https://bunshokarte.com/media) ｜ [Chrome Extension](https://bunshokarte.com/extension) ｜ [Zenn Technical Verification Article](https://zenn.dev/sosakubito/articles/ja-paper-ai-detector-60597-benchmark) ｜ [note Tag Hub (`#AIとやってみた`)](https://note.com/hashtag/AIとやってみた)
+> - **Companion Resources**: [Accuracy & Methodology](https://bunshokarte.com/accuracy) ｜ [Editorial & Media Teams](https://bunshokarte.com/media) ｜ [Chrome Extension](https://bunshokarte.com/extension) ｜ [Zenn Technical Verification Article](https://zenn.dev/sosakubito/articles/f04516a48b8d48) ｜ [note Tag Hub (`#AIとやってみた`)](https://note.com/hashtag/AIとやってみた)
 
 ![Japanese Academic AI Detection Benchmark 2026](./assets/social_preview_1280x640.png)
 
